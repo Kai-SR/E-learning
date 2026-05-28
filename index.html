@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>P5R E-Learning — Take Your Time</title>
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;700;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- =======================================================
+       TRANSITION + BACKGROUND
+  ======================================================== -->
+  <div class="p5r-transition-overlay" id="transition-curtain"></div>
+
+  <div class="p5r-animated-bg">
+    <div class="halftone-layer"></div>
+    <div class="graphic-lines-layer"></div>
+  </div>
+
+  <!-- =======================================================
+       NAVBAR
+  ======================================================== -->
+  <nav class="p5r-navbar">
+
+    <!-- LEFT -->
+    <div class="nav-left-bar">
+
+      <a
+        href="#"
+        class="nav-link"
+        onclick="openModal('modal-tentang'); return false;"
+      >
+        TENTANG
+      </a>
+
+      <a
+        href="kalender.php"
+        class="nav-link"
+        onclick="navigateP5R('kalender.php'); return false;"
+      >
+        CALENDAR
+      </a>
+
+      <a
+        href="artikel.php"
+        class="nav-link"
+        onclick="navigateP5R('artikel.php'); return false;"
+      >
+        ARTIKEL
+      </a>
+
+      <a
+        href="mapel.php"
+        class="nav-link"
+        onclick="navigateP5R('mapel.php'); return false;"
+      >
+        MAPEL
+      </a>
+
+      <a
+        href="materi.php"
+        class="nav-link"
+        onclick="navigateP5R('materi.php'); return false;"
+      >
+        COOP
+      </a>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="nav-right-auth">
+
+      <a href="login_guru.php" class="auth-box login-style">
+        TEACHER AREA
+      </a>
+
+      <a href="login_siswa.php" class="auth-box signin-style">
+        SIGN IN
+      </a>
+
+    </div>
+
+  </nav>
+
+  <!-- =======================================================
+       HERO SECTION
+  ======================================================== -->
+  <main class="p5r-container">
+
+    <!-- LEFT SIDE -->
+    <section class="hero-left">
+
+      <div class="hero-badge">
+        XI RPL 2 // E-LEARNING SYSTEM
+      </div>
+
+      <h1 class="hero-title">
+
+        <span class="title-line red">
+          PHANTOM
+        </span>
+
+        <span class="title-line white">
+          THIEVES
+        </span>
+
+        <span class="title-line outline">
+          ACADEMY
+        </span>
+
+      </h1>
+
+      <p class="hero-sub">
+        Sistem pembelajaran online berbasis misi.
+        Kumpulkan tugas, raih prestasi, dan jadilah
+        Phantom Thieves terbaik di akademi.
+      </p>
+
+      <!-- MENU -->
+      <div class="p5r-menu-stack">
+
+        <div
+          class="menu-stripe item-red"
+          onclick="navigateP5R('login_siswa.php')"
+        >
+          <span class="stripe-num">01</span>
+          <span class="stripe-text">MISSION</span>
+          <span class="stripe-arr">▶</span>
+        </div>
+
+        <div
+          class="menu-stripe item-black"
+          onclick="navigateP5R('materi.php')"
+        >
+          <span class="stripe-num">02</span>
+          <span class="stripe-text">CLASSROOM</span>
+          <span class="stripe-arr">▶</span>
+        </div>
+
+        <div
+          class="menu-stripe item-white"
+          onclick="navigateP5R('login_siswa.php')"
+        >
+          <span class="stripe-num">03</span>
+          <span class="stripe-text">PHANTOM STATUS</span>
+          <span class="stripe-arr">▶</span>
+        </div>
+
+        <div
+          class="menu-stripe item-gold"
+          onclick="navigateP5R('login_siswa.php')"
+        >
+          <span class="stripe-num">04</span>
+          <span class="stripe-text">CONFIDANT RANK</span>
+          <span class="stripe-arr">▶</span>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- RIGHT SIDE -->
+    <section class="hero-right">
+
+      <!-- CARDS -->
+      <div class="hero-card-stack">
+
+        <div class="info-card card-missions">
+
+          <div class="card-icon">⚡</div>
+
+          <div class="card-info">
+            <span class="card-num">2</span>
+            <span class="card-label">ACTIVE MISSIONS</span>
+          </div>
+
+        </div>
+
+        <div class="info-card card-students">
+
+          <div class="card-icon">👥</div>
+
+          <div class="card-info">
+            <span class="card-num">35</span>
+            <span class="card-label">PHANTOM THIEVES</span>
+          </div>
+
+        </div>
+
+        <div class="info-card card-subjects">
+
+          <div class="card-icon">📚</div>
+
+          <div class="card-info">
+            <span class="card-num">11</span>
+            <span class="card-label">SUBJECT AREAS</span>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- QUOTE -->
+      <div class="p5r-quote-box">
+
+        <div class="quote-bar"></div>
+
+        <span class="quote-text">
+          "I am thou, thou art I..."
+        </span>
+
+        <span class="quote-sub">
+          — Phantom Thieves Contract
+        </span>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- =======================================================
+       MODAL
+  ======================================================== -->
+  <div
+    class="p5r-modal-overlay"
+    id="modal-tentang"
+    style="display: none;"
+  >
+
+    <div class="p5r-modal">
+
+      <!-- HEADER -->
+      <div class="modal-header">
+
+        <h2 class="modal-title">
+          TENTANG KAMI
+        </h2>
+
+        <button
+          class="modal-close"
+          onclick="closeModal('modal-tentang')"
+        >
+          ✕
+        </button>
+
+      </div>
+
+      <!-- BODY -->
+      <div class="modal-body">
+
+        <p>
+          <strong>P5R E-Learning</strong> adalah platform
+          pembelajaran online dengan gaya visual
+          ala Phantom Thieves.
+        </p>
+
+        <br>
+
+        <p>
+          Dibangun menggunakan PHP + MySQL untuk
+          menciptakan pengalaman belajar yang lebih
+          modern, interaktif, dan tidak membosankan.
+        </p>
+
+        <br>
+
+        <p>
+          <strong>Fitur:</strong>
+          Upload tugas, dashboard guru, deadline,
+          kalender akademik, dan monitoring siswa.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- =======================================================
+       SUCCESS POPUP
+  ======================================================== -->
+  <div
+    class="p5r-alert-screen layer-success"
+    id="popup-success"
+    style="display: none;"
+  >
+
+    <div class="card-calling animated-pop">
+
+      <h1 class="font-phantom text-white">
+        MISSION ACCOMPLISHED
+      </h1>
+
+      <p class="sub-phantom">
+        BERKAS TUGAS BERHASIL DIKIRIM
+      </p>
+
+      <button
+        class="btn-close-p5r"
+        onclick="closeP5RAlert('popup-success')"
+      >
+        CONTINUE
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- =======================================================
+       FAILED POPUP
+  ======================================================== -->
+  <div
+    class="p5r-alert-screen layer-failed"
+    id="popup-failed"
+    style="display: none;"
+  >
+
+    <div class="card-failed-calling animated-shake">
+
+      <h1 class="font-phantom text-red">
+        DEADLINE EXPIRED
+      </h1>
+
+      <p class="sub-phantom">
+        STATUS: TUGAS GAGAL DIKUMPULKAN
+      </p>
+
+      <button
+        class="btn-close-p5r-dark"
+        onclick="closeP5RAlert('popup-failed')"
+      >
+        RETREAT
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- =======================================================
+       FOOTER
+  ======================================================== -->
+  <footer class="p5r-footer-bar">
+
+    <span>
+      SMKN 1 // XI RPL 2
+    </span>
+
+    <span>
+      PERSONA 5 ROYAL E-LEARNING SYSTEM
+    </span>
+
+  </footer>
+
+  <!-- =======================================================
+       JAVASCRIPT
+  ======================================================== -->
+  <script src="script.js"></script>
+
+</body>
+</html>
